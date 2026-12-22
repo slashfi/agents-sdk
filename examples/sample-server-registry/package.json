@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@slashfi/agents-sdk": "file:../../",
-    "hono": "^4.7.0"
+    "hono": "^4.13.26"
   },
   "devDependencies": {
     "@types/bun": "^1.3.0",
